@@ -1,5 +1,3 @@
-!http://icons.mysitemyway.com/wp-content/gallery/simple-red-glossy-icons-social-media-logos/101964-simple-red-glossy-icon-social-media-logos-propeller-logo.png(Karon-logo)!
-
 Welcome to the karyon wiki!
 
 Karyon in the context of molecular biology is essentially "a part of the cell containing DNA and RNA and responsible for growth and reproduction."
@@ -12,3 +10,11 @@ Bootstrapping , Libraries and Lifecycle Management (via NetflixOSS's Governator)
 Runtime Insights and Diagnostics (via built in Admin Console)
 Pluggable Web Resources (via JSR-311 and Jersey)
 Cloud Ready
+
+The following pages will get you started with karyon:
+
+[[Concepts]]
+[[Getting started]]
+[[Karyon extensions]]
+[[Karyon admin]]
+[[API (Javadocs)]]
