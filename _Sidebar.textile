@@ -8,7 +8,7 @@
 ** [[Karyon extensions]]
 ** [[Karyon admin]]
 ** [[Karyon examples]]
-* Javadoc
+* API (Javadocs)
 ** "karyon-core":http://netflix.github.com/karyon/karyon-core-javadoc/index.html
 ** "karyon-extensions":(http://netflix.github.com/karyon/karyon-extensions-javadoc/index.html
 ** "karyon-admin":http://netflix.github.com/karyon/karyon-admin-javadoc/index.html
