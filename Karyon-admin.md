@@ -1,7 +1,7 @@
 Karyon admin constitutes of two modules:
 
 ### Admin container
-This module starts an embedded jetty server from within karyon on port 8077 (overridden by setting a property "netflix.platform.admin.resources.port" with your port). 
+This module starts an embedded jetty server from within karyon on port 8077 (overridden by setting the property "netflix.platform.admin.resources.port" value to your port). 
 
 This admin interface provides two endpoints, _viz.,
 * _Healthcheck(Path: /healthcheck)_ This returns the HTTP response status as returned by [karyon's healthcheck handler](https://github.com/Netflix/karyon/blob/master/karyon-core/src/main/java/com/netflix/karyon/spi/HealthCheckHandler.java).
