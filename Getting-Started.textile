@@ -10,4 +10,4 @@ Following karyon binaries are published to Maven Central with organization as _"
 
 h2. Examples
 
-Karyon comes with a simple "hello world" example which gives a insight into how to use karyon. "Module's readme":https://github.com/Netflix/karyon/blob/master/karyon-examples/hello-netflix-oss/README.md provides a step by step guide on how to use.
+Karyon comes with a simple "hello world" example which gives an insight into how to use karyon. "Module's readme":https://github.com/Netflix/karyon/blob/master/karyon-examples/hello-netflix-oss/README.md provides a step by step guide on how to use.
