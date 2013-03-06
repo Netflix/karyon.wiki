@@ -12,8 +12,8 @@ This class integrates with eureka, initializes [Application](http://netflix.gith
 
 ### [KaryonServer](http://netflix.github.com/karyon/karyon-core-javadoc/com/netflix/karyon/server/KaryonServer.html)
 This is the main class which ties everything in karyon together. If you are writing a new extension, you must use this class and call the following methods at appropriate places in your extension:
-1. [initialize](http://netflix.github.com/karyon/karyon-core-javadoc/com/netflix/karyon/server/KaryonServer.html#initialize())
-2. [start](http://netflix.github.com/karyon/karyon-core-javadoc/com/netflix/karyon/server/KaryonServer.html#start())
-3. [close](http://netflix.github.com/karyon/karyon-core-javadoc/com/netflix/karyon/server/KaryonServer.html#close())
+*  [initialize](http://netflix.github.com/karyon/karyon-core-javadoc/com/netflix/karyon/server/KaryonServer.html#initialize()
+* [start](http://netflix.github.com/karyon/karyon-core-javadoc/com/netflix/karyon/server/KaryonServer.html#start()
+* [close](http://netflix.github.com/karyon/karyon-core-javadoc/com/netflix/karyon/server/KaryonServer.html#close()
 
 Refer to [KaryonGuiceContextListener](http://netflix.github.com/karyon/karyon-extensions-javadoc/com/netflix/karyon/server/guice/KaryonGuiceContextListener.html) as an example
