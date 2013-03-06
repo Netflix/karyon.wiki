@@ -20,10 +20,10 @@ Any requests to the root (/) also gets redirected to the above url.
 
 This module also contains the following rest endpoints serving JSON response:
 
-* "/adminres/webadmin/jmx": A list of JMX beans available on the platform mbean server with their attributes.
-* "/adminres/webadmin/env": All java environment variables defined for this java application.
-* "/adminres/webadmin/jars": List of all jars available in the application's classpath.
-* "/adminres/webadmin/properties": All properties available via archaius.
-* "/adminres/webadmin/eureka": All instances available to eureka, if eureka integration is enabled.
+* "/webadmin/jmx": A list of JMX beans available on the platform mbean server with their attributes.
+* "/webadmin/env": All java environment variables defined for this java application.
+* "/webadmin/jars": List of all jars available in the application's classpath.
+* "/webadmin/properties": All properties available via archaius.
+* "/webadmin/eureka": All instances available to eureka, if eureka integration is enabled.
 
 The user interface is built using the above rest endpoints. These endpoints can be used to create a custom user interface for your application. In such a case, you can override the redirection from root (/) to the karyon user interface, by setting the redirect url in a property "com.netflix.karyon.admin.default.page". Karyon treats this property as a dynamic property hence the value if set at any stage of the application lifecycle, is used for the next redirect.
