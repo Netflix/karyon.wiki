@@ -3,10 +3,10 @@ h2. Maven / Artifacts
 Following karyon binaries are published to Maven Central with organization as _"com.netflix.karyon"_
 
 |*Module name*|*Module details*|
-|*karyon-core*|[[Karyon core]]|
-|*karyon-extensions*|[[Karyon extensions]]|
-|*karyon-admin*|[[karyon admin]]|
-|*karyon-admin-web*|[[karyon-admin]]|
+|karyon-core|[[Karyon core]]|
+|karyon-extensions|[[Karyon extensions]]|
+|karyon-admin|[[karyon admin]]|
+|karyon-admin-web|[[karyon-admin]]|
 
 h2. Examples
 
