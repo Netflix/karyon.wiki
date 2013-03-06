@@ -11,7 +11,7 @@ Karyon can be thought of as the nucleus of a blueprint that contains the followi
 * Pluggable Web Resources (via JSR-311 and Jersey)
 * Cloud Ready
 
-The following pages will get you started with karyon:
+The following pages will get you acquainted with karyon:
 
 [[Getting started]]
 [[Concepts]]
