@@ -27,3 +27,7 @@ This module also contains the following rest endpoints serving JSON response:
 * "/webadmin/eureka": All instances available to eureka, if eureka integration is enabled.
 
 The user interface is built using the above rest endpoints. These endpoints can be used to create a custom user interface for your application. In such a case, you can override the redirection from root (/) to the karyon user interface, by setting the redirect url in a property "com.netflix.karyon.admin.default.page". Karyon treats this property as a dynamic property hence the value if set at any stage of the application lifecycle, is used for the next redirect.
+
+### Access Control
+* Be sure to control who has access to the Karyon admin console. 
+* This admin console allows users to browse all properties - including System and Env properties such as AWS_ACCESS_KEY_ID and AWS_SECRET_KEY.
