@@ -31,4 +31,4 @@ The user interface is built using the above rest endpoints. These endpoints can 
 ### Access Control and Hiding Sensitive Properties
 * Be sure to control who has access to the Karyon admin console. 
 * This admin console allows users to browse all properties - including System and Env properties such as AWS_ACCESS_KEY_ID and AWS_SECRET_KEY.
-* You can mask specific properties by setting the following property as follows: netflix.platform.admin.resources.masked.property.names=[comma-separated-list-of-properties]
+* As of karyon 1.0.20, you can mask specific properties by setting the following property as follows: netflix.platform.admin.resources.masked.property.names=[comma-separated-list-of-properties]
