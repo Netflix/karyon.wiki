@@ -1,6 +1,6 @@
 # Introduction
 
-When we [open-sourced karyon](http://techblog.netflix.com/2013/03/karyon-nucleus-of-composable-web-service.html) we did not add the "runtime aspects" of karyon that we have inside Netflix. karyon 2.0 intends to fill this gap by open-sourcing these runtime aspects and also augment karyon as a multi-protoco, light-weight container with a flexible I/O model.
+When we [open-sourced karyon](http://techblog.netflix.com/2013/03/karyon-nucleus-of-composable-web-service.html) we did not add the "runtime aspects" of karyon that we have inside Netflix. karyon 2.0 intends to fill this gap by open-sourcing these runtime aspects and also augment karyon as a multi-protocol, light-weight container with a flexible I/O model.
 
 # Features
 
