@@ -27,3 +27,7 @@ Karyon 2.0 will contain the following changes:
 
 Karyon 2.0 is currently under heavy development and the current code can be found in the [karyon 2.0 branch](https://github.com/Netflix/karyon/tree/karyon2.0)
 We do have an artifact in maven with version 2.0.02 but it is not production quality and will be undergoing a lot of API change in the coming days, so it is not a good idea to use it as of now.
+
+# Open Issues
+
+Open issues for karyon 2.0 can be tracked using the 2.0.0 Milestone: https://github.com/Netflix/karyon/issues?milestone=2&state=open
